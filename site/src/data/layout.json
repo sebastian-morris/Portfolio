@@ -1,0 +1,2502 @@
+{
+  "version": 1,
+  "building": {
+    "x0": 7.65,
+    "z0": 8,
+    "x1": 28.6,
+    "z1": 34.9,
+    "height": 9
+  },
+  "dividers": {
+    "x": 19.950000000000003,
+    "z": 21
+  },
+  "spawn": {
+    "x": 23.700000000000003,
+    "z": 31.85,
+    "yaw": 45
+  },
+  "cranes": [
+    0.31,
+    0.835
+  ],
+  "doors": [
+    0.12,
+    0.9
+  ],
+  "items": [
+    {
+      "id": "jeep",
+      "kind": "jeep",
+      "rot": 0,
+      "title": "Jeep Wrangler Rebuild",
+      "content": "jeep-rebuild",
+      "anchor": "NW",
+      "offset": [
+        2.74,
+        3.73
+      ]
+    },
+    {
+      "id": "chevelle",
+      "kind": "muscle-car",
+      "rot": 0,
+      "title": "1971 Chevelle",
+      "content": "chevelle-restoration",
+      "anchor": "NW",
+      "offset": [
+        7.05,
+        3.18
+      ]
+    },
+    {
+      "id": "miata",
+      "kind": "roadster",
+      "rot": 0,
+      "title": "Miata Repairs / Modification",
+      "content": "miata",
+      "anchor": "NW",
+      "offset": [
+        10.540000000000001,
+        3.61
+      ]
+    },
+    {
+      "id": "chev-engine",
+      "kind": "engine-stand",
+      "rot": 45,
+      "title": "Rebuilt small-block",
+      "description": "Engine rebuild: teardown, machining, reassembly",
+      "anchor": "NW",
+      "offset": [
+        5.23,
+        4.99
+      ]
+    },
+    {
+      "id": "chev-hoist",
+      "kind": "engine-hoist",
+      "rot": -90,
+      "anchor": "NW",
+      "offset": [
+        7.86,
+        5
+      ]
+    },
+    {
+      "id": "chev-hood",
+      "kind": "panel-stand",
+      "rot": -135,
+      "anchor": "NW",
+      "offset": [
+        5.29,
+        1.69
+      ]
+    },
+    {
+      "id": "chev-mig",
+      "kind": "mig-welder",
+      "rot": 70,
+      "title": "MIG welder",
+      "description": "Rust repair: patch panels, floor pans, quarters",
+      "anchor": "NW",
+      "offset": [
+        5.5,
+        3.97
+      ]
+    },
+    {
+      "id": "chev-cart",
+      "kind": "tool-cart",
+      "rot": 60,
+      "anchor": "NW",
+      "offset": [
+        1.12,
+        5.74
+      ]
+    },
+    {
+      "id": "chev-ratchet",
+      "kind": "ratchet",
+      "title": "Ratchet & sockets",
+      "description": "Frame-off disassembly, bolt by bolt",
+      "rot": -10,
+      "anchor": "NW",
+      "offset": [
+        1.1400000000000001,
+        5.58
+      ]
+    },
+    {
+      "id": "chev-torque",
+      "kind": "torque-wrench",
+      "title": "Torque wrench",
+      "description": "Reassembly to factory torque specs",
+      "rot": -25,
+      "anchor": "NW",
+      "offset": [
+        1.09,
+        5.96
+      ]
+    },
+    {
+      "id": "chev-grinder",
+      "kind": "angle-grinder",
+      "title": "Angle grinder",
+      "description": "Cutting out rust, dressing welds",
+      "y": 0,
+      "rot": 30,
+      "anchor": "NW",
+      "offset": [
+        7.640000000000001,
+        6.01
+      ]
+    },
+    {
+      "id": "chev-jack",
+      "kind": "floor-jack",
+      "rot": 200,
+      "anchor": "NW",
+      "offset": [
+        7.54,
+        6.8100000000000005
+      ]
+    },
+    {
+      "id": "chev-creeper",
+      "kind": "creeper",
+      "rot": 75,
+      "anchor": "NW",
+      "offset": [
+        6.47,
+        6.15
+      ]
+    },
+    {
+      "id": "prusa-bench",
+      "kind": "printer-workstation",
+      "rot": 90,
+      "anchor": "NW",
+      "offset": [
+        0.67,
+        9.03
+      ]
+    },
+    {
+      "id": "prusa",
+      "kind": "printer3d",
+      "rot": 90,
+      "title": "Pursa MRK3 Assembly",
+      "content": "pursa-mrk3-assembly",
+      "anchor": "NW",
+      "offset": [
+        1.75,
+        8.950000000000001
+      ]
+    },
+    {
+      "id": "skate",
+      "kind": "skate-rack",
+      "rot": 90,
+      "title": "Carbon Fiber Longboards",
+      "content": "skateboard-business",
+      "anchor": "NW",
+      "offset": [
+        0.53,
+        11.6
+      ]
+    },
+    {
+      "id": "tire-rig",
+      "kind": "tire-rig",
+      "rot": -135,
+      "title": "Tire Modeling Analysis",
+      "content": "tire-modeling-analysis",
+      "anchor": "NW",
+      "offset": [
+        7.07,
+        10.5
+      ]
+    },
+    {
+      "id": "a7iii",
+      "kind": "camera-repair",
+      "rot": -25,
+      "title": "Sony A7iii Shutter Replacement",
+      "content": "sony-a7iii-shutter-replacement",
+      "anchor": "NW",
+      "offset": [
+        11.07,
+        10.06
+      ]
+    },
+    {
+      "id": "a7iii-stool",
+      "kind": "stool",
+      "anchor": "NW",
+      "offset": [
+        10.700000000000001,
+        10.51
+      ]
+    },
+    {
+      "id": "ext-door1",
+      "kind": "extinguisher",
+      "anchor": "NW",
+      "offset": [
+        0.4,
+        5.3
+      ]
+    },
+    {
+      "id": "elite-desk",
+      "kind": "draft-desk",
+      "rot": 90,
+      "anchor": "SW",
+      "offset": [
+        0.68,
+        -11.620000000000001
+      ]
+    },
+    {
+      "id": "elite-designs",
+      "kind": "drafting-table",
+      "rot": 90,
+      "title": "Elite Designs",
+      "content": "elite-designs",
+      "anchor": "SW",
+      "offset": [
+        2.65,
+        -11.49
+      ]
+    },
+    {
+      "id": "elite-chair1",
+      "kind": "chair",
+      "rot": 15,
+      "anchor": "SW",
+      "offset": [
+        2.38,
+        -13.09
+      ]
+    },
+    {
+      "id": "elite-chair2",
+      "kind": "chair",
+      "rot": 135,
+      "anchor": "SW",
+      "offset": [
+        1.7,
+        -10.07
+      ]
+    },
+    {
+      "id": "sebs-productions",
+      "kind": "photo-backdrop",
+      "rot": 180,
+      "title": "Sebs Productions",
+      "content": "sebs-productions",
+      "anchor": "SW",
+      "offset": [
+        9.05,
+        -0.45
+      ]
+    },
+    {
+      "id": "sebs-stool",
+      "kind": "stool",
+      "anchor": "SW",
+      "offset": [
+        9.17,
+        -0.96
+      ]
+    },
+    {
+      "id": "sebs-light-l",
+      "kind": "softbox",
+      "rot": 54,
+      "anchor": "SW",
+      "offset": [
+        7.48,
+        -1.54
+      ]
+    },
+    {
+      "id": "sebs-light-r",
+      "kind": "softbox",
+      "rot": -54,
+      "anchor": "SW",
+      "offset": [
+        10.9,
+        -1.79
+      ]
+    },
+    {
+      "id": "sebs-fx6",
+      "kind": "camera-tripod",
+      "rot": 30,
+      "label": "FX6",
+      "title": "Sony FX6",
+      "description": "Cinema camera: commercial + event video",
+      "anchor": "SW",
+      "offset": [
+        7.91,
+        -2.31
+      ]
+    },
+    {
+      "id": "sebs-a7iv",
+      "kind": "camera-tripod",
+      "rot": -30,
+      "label": "A7IV",
+      "title": "Sony A7 IV",
+      "description": "Stills: portraits, real estate, events",
+      "anchor": "SW",
+      "offset": [
+        10.44,
+        -2.2600000000000002
+      ]
+    },
+    {
+      "id": "sebs-grip",
+      "kind": "grip-cart",
+      "rot": -90,
+      "title": "Grip cart",
+      "description": "Stands, cases, batteries and the drone kit",
+      "anchor": "SW",
+      "offset": [
+        11.26,
+        -0.85
+      ]
+    },
+    {
+      "id": "super-rides",
+      "kind": "hot-rod",
+      "rot": 90,
+      "title": "Super Rides by Jordan",
+      "content": "super-rides-by-jordan",
+      "anchor": "SW",
+      "offset": [
+        3.36,
+        -6.21
+      ]
+    },
+    {
+      "id": "sr-wheel",
+      "kind": "english-wheel",
+      "rot": -180,
+      "title": "English wheel",
+      "description": "Shaping compound curves in sheet metal",
+      "anchor": "SW",
+      "offset": [
+        1.53,
+        -7.86
+      ]
+    },
+    {
+      "id": "sr-oxy",
+      "kind": "oxy-cart",
+      "rot": 120,
+      "title": "Oxy-acetylene torch",
+      "description": "Heating, bending and gas welding",
+      "anchor": "SW",
+      "offset": [
+        0.9500000000000001,
+        -8.61
+      ]
+    },
+    {
+      "id": "sr-cart",
+      "kind": "tool-cart",
+      "rot": 160,
+      "anchor": "SW",
+      "offset": [
+        4.01,
+        -7.8
+      ]
+    },
+    {
+      "id": "sr-hammer",
+      "kind": "ball-peen",
+      "title": "Body hammer",
+      "description": "Planishing and metal finishing",
+      "rot": 40,
+      "anchor": "SW",
+      "offset": [
+        3.95,
+        -7.9
+      ]
+    },
+    {
+      "id": "sr-snips",
+      "kind": "tin-snips",
+      "title": "Tin snips",
+      "description": "Cutting sheet-metal patterns",
+      "rot": -30,
+      "anchor": "SW",
+      "offset": [
+        4.15,
+        -7.65
+      ]
+    },
+    {
+      "id": "fsae",
+      "kind": "formula-car",
+      "rot": 140,
+      "title": "Berkeley Formula SAE",
+      "content": "berkeley-formula-sae",
+      "anchor": "SW",
+      "offset": [
+        9.63,
+        -11.700000000000001
+      ]
+    },
+    {
+      "id": "fsae-cart",
+      "kind": "tool-cart",
+      "rot": -165,
+      "color": "#1b2a5c",
+      "anchor": "SW",
+      "offset": [
+        8.88,
+        -12.85
+      ]
+    },
+    {
+      "id": "fsae-torque",
+      "kind": "torque-wrench",
+      "title": "Torque wrench",
+      "description": "Suspension + upright assembly",
+      "rot": 0,
+      "anchor": "SW",
+      "offset": [
+        9.11,
+        -12.85
+      ]
+    },
+    {
+      "id": "fsae-caliper",
+      "kind": "caliper",
+      "title": "Calipers",
+      "description": "Measuring suspension parts",
+      "rot": -10,
+      "anchor": "SW",
+      "offset": [
+        8.77,
+        -12.77
+      ]
+    },
+    {
+      "id": "fsae-tires1",
+      "kind": "tire-stack",
+      "title": "Spare Hoosiers",
+      "description": "Tire data drives the vehicle-dynamics model",
+      "anchor": "SW",
+      "offset": [
+        8.040000000000001,
+        -12.22
+      ],
+      "rot": -15
+    },
+    {
+      "id": "fsae-tires2",
+      "kind": "tire-stack",
+      "rot": 15,
+      "anchor": "SW",
+      "offset": [
+        8.51,
+        -12.19
+      ]
+    },
+    {
+      "id": "js-forensics",
+      "kind": "scan-station",
+      "rot": 180,
+      "title": "JS Forensics",
+      "content": "js-forensics",
+      "anchor": "SW",
+      "offset": [
+        10.63,
+        -6.8500000000000005
+      ]
+    },
+    {
+      "id": "js-cases",
+      "kind": "case-pile",
+      "rot": 120,
+      "title": "Field kit",
+      "description": "Scanner cases, rugged laptop for registration, mapping drone",
+      "anchor": "SW",
+      "offset": [
+        9.63,
+        -6.15
+      ]
+    },
+    {
+      "id": "bay-groundworks",
+      "kind": "skid-steer",
+      "rot": 90,
+      "title": "Bay Groundworks",
+      "content": "bay-groundworks",
+      "anchor": "SW",
+      "offset": [
+        2.62,
+        -1.73
+      ]
+    },
+    {
+      "id": "bay-barrow",
+      "kind": "wheelbarrow",
+      "rot": 200,
+      "title": "Wheelbarrow",
+      "description": "Moving base rock and soil",
+      "anchor": "SW",
+      "offset": [
+        4.99,
+        -1.5
+      ]
+    },
+    {
+      "id": "bay-compactor",
+      "kind": "plate-compactor",
+      "rot": 60,
+      "title": "Plate compactor",
+      "description": "Compacting base for pavers and slabs",
+      "anchor": "SW",
+      "offset": [
+        1.79,
+        -3.4
+      ]
+    },
+    {
+      "id": "bay-buckets",
+      "kind": "bucket-group",
+      "anchor": "SW",
+      "offset": [
+        1.11,
+        -6.88
+      ],
+      "rot": -60
+    },
+    {
+      "id": "ext-door2",
+      "kind": "extinguisher",
+      "anchor": "SW",
+      "offset": [
+        0.27,
+        -12.3
+      ]
+    },
+    {
+      "id": "computer-desk",
+      "kind": "computer-desk",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -1.3900000000000001,
+        0.76
+      ],
+      "scale": 1.1
+    },
+    {
+      "id": "photo-shelves",
+      "kind": "photo-shelves",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -5.86,
+        0.68
+      ]
+    },
+    {
+      "id": "pv-fx6",
+      "kind": "cine-camera",
+      "title": "Sony FX6",
+      "description": "Cinema camera for commercial + event work",
+      "y": 0.92,
+      "rot": 25,
+      "anchor": "NE",
+      "offset": [
+        -6.87,
+        0.88
+      ]
+    },
+    {
+      "id": "pv-fx3",
+      "kind": "camera",
+      "title": "Sony FX3",
+      "description": "Compact cinema body, gimbal + run-and-gun",
+      "y": 0.92,
+      "rot": -10,
+      "anchor": "NE",
+      "offset": [
+        -6.28,
+        0.84
+      ]
+    },
+    {
+      "id": "pv-a7iv",
+      "kind": "camera",
+      "title": "Sony A7 IV",
+      "description": "Stills: portraits, events, real estate",
+      "y": 0.92,
+      "rot": 15,
+      "anchor": "NE",
+      "offset": [
+        -5.69,
+        0.8200000000000001
+      ]
+    },
+    {
+      "id": "pv-lens1",
+      "kind": "lens",
+      "title": "24-70mm f/2.8",
+      "description": "Workhorse zoom",
+      "y": 0.92,
+      "anchor": "NE",
+      "offset": [
+        -5.43,
+        0.84
+      ]
+    },
+    {
+      "id": "pv-lens2",
+      "kind": "lens",
+      "title": "85mm f/1.4",
+      "description": "Portrait prime",
+      "y": 0.92,
+      "anchor": "NE",
+      "offset": [
+        -4.96,
+        0.6900000000000001
+      ]
+    },
+    {
+      "id": "pv-gimbal",
+      "kind": "gimbal",
+      "title": "Gimbal",
+      "description": "Stabilised moving shots",
+      "y": 0.92,
+      "rot": 20,
+      "anchor": "NE",
+      "offset": [
+        -6.99,
+        0.96
+      ]
+    },
+    {
+      "id": "pv-drone",
+      "kind": "drone",
+      "title": "Drone",
+      "description": "Aerial photo/video — FAA Part 107 certified",
+      "y": 0.92,
+      "rot": -30,
+      "anchor": "NE",
+      "offset": [
+        -4.98,
+        0.9400000000000001
+      ]
+    },
+    {
+      "id": "pv-light",
+      "kind": "video-light",
+      "title": "LED panel",
+      "description": "Portable video lighting",
+      "y": 0.92,
+      "rot": 5,
+      "anchor": "NE",
+      "offset": [
+        -6.55,
+        0.91
+      ]
+    },
+    {
+      "id": "mech-cabinets",
+      "kind": "mech-cabinets",
+      "rot": -90,
+      "anchor": "NE",
+      "offset": [
+        -0.76,
+        6.4
+      ]
+    },
+    {
+      "id": "m-sockets",
+      "kind": "socket-case",
+      "title": "Socket set",
+      "description": "Metric + SAE sockets, extensions and swivels",
+      "rot": -90,
+      "anchor": "NE",
+      "offset": [
+        -0.85,
+        5.35
+      ]
+    },
+    {
+      "id": "m-wrenches",
+      "kind": "wrench-set",
+      "title": "Combination wrenches",
+      "description": "The everyday spanners, 8–19 mm",
+      "rot": -90,
+      "anchor": "NE",
+      "offset": [
+        -0.8,
+        6.15
+      ]
+    },
+    {
+      "id": "m-drivers",
+      "kind": "screwdriver-set",
+      "title": "Screwdrivers",
+      "description": "Flat, Phillips and Torx",
+      "rot": -90,
+      "anchor": "NE",
+      "offset": [
+        -0.85,
+        6.85
+      ]
+    },
+    {
+      "id": "m-ratchet",
+      "kind": "ratchet",
+      "title": "Ratchet",
+      "description": "3/8\" drive ratchet",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -1,
+        7.35
+      ]
+    },
+    {
+      "id": "m-torque",
+      "kind": "torque-wrench",
+      "title": "Torque wrench",
+      "description": "Fasteners to spec, every time",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -0.65,
+        7.45
+      ]
+    },
+    {
+      "id": "mech-bench",
+      "kind": "steel-bench",
+      "rot": 90,
+      "anchor": "NE",
+      "offset": [
+        -3,
+        6.4
+      ]
+    },
+    {
+      "id": "m-grinder",
+      "kind": "angle-grinder",
+      "title": "Angle grinder",
+      "description": "Cutting, grinding and finishing",
+      "rot": 90,
+      "anchor": "NE",
+      "offset": [
+        -3,
+        5.75
+      ]
+    },
+    {
+      "id": "m-snips",
+      "kind": "tin-snips",
+      "title": "Hand shears",
+      "description": "Aviation snips for sheet metal",
+      "rot": 20,
+      "anchor": "NE",
+      "offset": [
+        -3.15,
+        6.15
+      ]
+    },
+    {
+      "id": "m-hammer",
+      "kind": "ball-peen",
+      "title": "Ball peen hammer",
+      "description": "Peening, punches and chisels",
+      "rot": -20,
+      "anchor": "NE",
+      "offset": [
+        -2.85,
+        6.45
+      ]
+    },
+    {
+      "id": "m-deadblow",
+      "kind": "dead-blow",
+      "title": "Dead blow hammer",
+      "description": "Persuasion without the marks",
+      "rot": 30,
+      "anchor": "NE",
+      "offset": [
+        -3.15,
+        6.8
+      ]
+    },
+    {
+      "id": "m-vise",
+      "kind": "vise-grip",
+      "title": "Locking pliers",
+      "description": "Clamp, hold, extract",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -2.8,
+        6.95
+      ]
+    },
+    {
+      "id": "m-pry",
+      "kind": "pry-bar",
+      "title": "Pry bar",
+      "description": "Separating ball joints and stuck parts",
+      "rot": 80,
+      "anchor": "NE",
+      "offset": [
+        -3,
+        7.1
+      ]
+    },
+    {
+      "id": "mech-cart",
+      "kind": "tool-cart",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -3,
+        8.7
+      ]
+    },
+    {
+      "id": "m-breaker",
+      "kind": "breaker-bar",
+      "title": "Breaker bar",
+      "description": "Axle nuts, crank bolts, seized hardware",
+      "rot": 90,
+      "anchor": "NE",
+      "offset": [
+        -3,
+        8.6
+      ]
+    },
+    {
+      "id": "m-pliers",
+      "kind": "pliers",
+      "title": "Pliers",
+      "description": "Slip-joint, needle-nose and cutters",
+      "rot": 30,
+      "anchor": "NE",
+      "offset": [
+        -3.2,
+        8.8
+      ]
+    },
+    {
+      "id": "m-meter",
+      "kind": "multimeter",
+      "title": "Multimeter",
+      "description": "Automotive electrical diagnosis",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -2.8,
+        8.75
+      ]
+    },
+    {
+      "id": "mech-jack",
+      "kind": "floor-jack",
+      "rot": 125,
+      "title": "Floor jack",
+      "description": "Lifting + jack stands, always",
+      "anchor": "NE",
+      "offset": [
+        -4.15,
+        8.96
+      ]
+    },
+    {
+      "id": "mech-stand1",
+      "kind": "jack-stand",
+      "anchor": "NE",
+      "offset": [
+        -4.48,
+        8.4
+      ]
+    },
+    {
+      "id": "mech-stand2",
+      "kind": "jack-stand",
+      "anchor": "NE",
+      "offset": [
+        -4.51,
+        8.700000000000001
+      ]
+    },
+    {
+      "id": "mech-creeper",
+      "kind": "creeper",
+      "rot": 45,
+      "anchor": "NE",
+      "offset": [
+        -4.11,
+        7.890000000000001
+      ]
+    },
+    {
+      "id": "compressor",
+      "kind": "compressor",
+      "rot": -90,
+      "title": "Air compressor",
+      "description": "80-gallon two-stage, feeds the whole shop",
+      "anchor": "NE",
+      "offset": [
+        -0.74,
+        9.31
+      ]
+    },
+    {
+      "id": "air-hose",
+      "kind": "air-hose",
+      "title": "Air hose",
+      "description": "3/8\" hose on quick couplers",
+      "y": 0,
+      "anchor": "NE",
+      "offset": [
+        -1.43,
+        9.120000000000001
+      ]
+    },
+    {
+      "id": "air-table",
+      "kind": "air-table",
+      "rot": -90,
+      "anchor": "NE",
+      "offset": [
+        -0.81,
+        10.96
+      ]
+    },
+    {
+      "id": "air-die",
+      "kind": "die-grinder",
+      "title": "Die grinder",
+      "description": "Porting, deburring, tight spots",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -0.91,
+        10.41
+      ]
+    },
+    {
+      "id": "air-chisel",
+      "kind": "air-chisel",
+      "title": "Air hammer",
+      "description": "Cutting panels, busting rusted bolts",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -0.76,
+        10.76
+      ]
+    },
+    {
+      "id": "air-impact",
+      "kind": "impact-gun",
+      "title": "Impact wrench",
+      "description": "1/2\" impact for lug nuts and suspension",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -0.91,
+        11.21
+      ]
+    },
+    {
+      "id": "air-ratchet",
+      "kind": "air-ratchet",
+      "title": "Air ratchet",
+      "description": "Fast run-down in tight engine bays",
+      "rot": 0,
+      "anchor": "NE",
+      "offset": [
+        -0.71,
+        11.56
+      ]
+    },
+    {
+      "id": "blaster",
+      "kind": "sandblaster",
+      "rot": -90,
+      "title": "Blast cabinet",
+      "description": "Stripping parts to bare metal before paint",
+      "anchor": "NE",
+      "offset": [
+        -0.8200000000000001,
+        12.5
+      ]
+    },
+    {
+      "id": "weld-mig",
+      "kind": "mig-welder",
+      "rot": -90,
+      "title": "MIG welding",
+      "description": "Steel fabrication, tacking and seam welds",
+      "anchor": "SE",
+      "offset": [
+        -0.8200000000000001,
+        -12.72
+      ]
+    },
+    {
+      "id": "weld-tig",
+      "kind": "tig-welder",
+      "rot": -90,
+      "title": "TIG welding",
+      "description": "Precise steel + aluminum welds",
+      "anchor": "SE",
+      "offset": [
+        -0.77,
+        -11.96
+      ]
+    },
+    {
+      "id": "weld-plasma",
+      "kind": "plasma-cutter",
+      "rot": -90,
+      "title": "Plasma cutter",
+      "description": "Fast, clean cuts in plate and tube",
+      "anchor": "SE",
+      "offset": [
+        -0.6900000000000001,
+        -11.31
+      ]
+    },
+    {
+      "id": "weld-oxy",
+      "kind": "oxy-cart",
+      "rot": -90,
+      "title": "Oxy-acetylene",
+      "description": "Cutting, heating and brazing",
+      "anchor": "SE",
+      "offset": [
+        -0.58,
+        -10.61
+      ]
+    },
+    {
+      "id": "weld-table",
+      "kind": "weld-table",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -2.96,
+        -11.74
+      ]
+    },
+    {
+      "id": "w-helmet",
+      "kind": "weld-helmet",
+      "title": "Welding helmet",
+      "description": "Auto-darkening, MIG / TIG / stick",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -2.91,
+        -12.39
+      ]
+    },
+    {
+      "id": "w-gloves",
+      "kind": "gloves",
+      "title": "Welding gloves",
+      "description": "Leather MIG + thin TIG gloves",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -2.56,
+        -12.290000000000001
+      ]
+    },
+    {
+      "id": "w-grinder",
+      "kind": "angle-grinder",
+      "title": "Angle grinder",
+      "description": "Bevelling joints, flap-disc finishing",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -3.21,
+        -11.89
+      ]
+    },
+    {
+      "id": "w-chip",
+      "kind": "chipping-hammer",
+      "title": "Chipping hammer",
+      "description": "Knocking slag off stick welds",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -2.71,
+        -11.84
+      ]
+    },
+    {
+      "id": "w-brush",
+      "kind": "wire-brush",
+      "title": "Wire brush",
+      "description": "Clean metal before and after",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -3.11,
+        -11.39
+      ]
+    },
+    {
+      "id": "w-mag",
+      "kind": "mag-square",
+      "title": "Welding magnets",
+      "description": "Holding parts square for tacking",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -2.66,
+        -11.39
+      ]
+    },
+    {
+      "id": "w-clamp",
+      "kind": "weld-clamp",
+      "title": "C-clamp pliers",
+      "description": "Fixturing on the table",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -3.18,
+        -12.1
+      ]
+    },
+    {
+      "id": "w-file",
+      "kind": "file",
+      "title": "Files",
+      "description": "Deburring and fitting",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -2.7800000000000002,
+        -12.05
+      ]
+    },
+    {
+      "id": "wood-bench-a",
+      "kind": "wood-bench",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.07,
+        -8.58
+      ]
+    },
+    {
+      "id": "saw-station",
+      "kind": "saw-station",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -3.21,
+        -8.61
+      ]
+    },
+    {
+      "id": "wd-drill",
+      "kind": "drill",
+      "title": "Cordless drill",
+      "description": "Drilling and driving",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.1400000000000001,
+        -9.43
+      ]
+    },
+    {
+      "id": "wd-impact",
+      "kind": "impact-driver",
+      "title": "Impact driver",
+      "description": "Lag screws and decking",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.07,
+        -8.98
+      ]
+    },
+    {
+      "id": "wd-circ",
+      "kind": "circular-saw",
+      "title": "Circular saw",
+      "description": "Breaking down sheet goods and lumber",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.19,
+        -8.43
+      ]
+    },
+    {
+      "id": "wd-router",
+      "kind": "router",
+      "title": "Router",
+      "description": "Edge profiles, dados and flush trims",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1,
+        -7.83
+      ]
+    },
+    {
+      "id": "wd-belt",
+      "kind": "belt-sander",
+      "title": "Belt sander",
+      "description": "Fast stock removal",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.21,
+        -9.63
+      ]
+    },
+    {
+      "id": "wd-orbital",
+      "kind": "orbital-sander",
+      "title": "Random orbital sander",
+      "description": "Finish sanding",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1.03,
+        -9.18
+      ]
+    },
+    {
+      "id": "wd-jigsaw",
+      "kind": "jigsaw",
+      "title": "Jigsaw",
+      "description": "Curves and cut-outs",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.21,
+        -8.78
+      ]
+    },
+    {
+      "id": "wd-plane",
+      "kind": "hand-plane",
+      "title": "Hand plane",
+      "description": "Truing edges by hand",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1.19,
+        -8.11
+      ]
+    },
+    {
+      "id": "wd-chisel",
+      "kind": "chisel",
+      "title": "Chisels",
+      "description": "Joinery: mortises, paring",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1.26,
+        -7.98
+      ]
+    },
+    {
+      "id": "wd-mallet",
+      "kind": "mallet",
+      "title": "Mallet",
+      "description": "Driving chisels and joints",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1.21,
+        -7.71
+      ]
+    },
+    {
+      "id": "wd-miter",
+      "kind": "miter-saw",
+      "title": "Mitre saw",
+      "description": "Square + angled crosscuts",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -3.16,
+        -9.01
+      ]
+    },
+    {
+      "id": "wd-clamp",
+      "kind": "clamp",
+      "title": "Bar clamps",
+      "description": "Glue-ups and holding work",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -3.3200000000000003,
+        -8.21
+      ]
+    },
+    {
+      "id": "wd-tape",
+      "kind": "tape-measure",
+      "title": "Tape measure",
+      "description": "Measure twice, cut once",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -3.02,
+        -7.96
+      ]
+    },
+    {
+      "id": "wd-square",
+      "kind": "speed-square",
+      "title": "Speed square",
+      "description": "Marking square and rafter angles",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -3.3200000000000003,
+        -7.8100000000000005
+      ]
+    },
+    {
+      "id": "electronics-bench",
+      "kind": "electronics-bench",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1,
+        -5.4
+      ]
+    },
+    {
+      "id": "el-solder",
+      "kind": "soldering-iron",
+      "title": "Soldering",
+      "description": "Wiring harnesses, sensors, PCB rework",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1.05,
+        -5.8500000000000005
+      ]
+    },
+    {
+      "id": "el-meter",
+      "kind": "multimeter",
+      "title": "Multimeter",
+      "description": "Continuity, voltage and current checks",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1,
+        -5.05
+      ]
+    },
+    {
+      "id": "composites-bench",
+      "kind": "composites-bench",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -1,
+        -2.96
+      ]
+    },
+    {
+      "id": "cf-resin",
+      "kind": "resin-jug",
+      "title": "Epoxy resin",
+      "description": "Wet layup + vacuum infusion",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -0.9500000000000001,
+        -3.7600000000000002
+      ]
+    },
+    {
+      "id": "cf-cups",
+      "kind": "mixing-cups",
+      "title": "Mixing cups",
+      "description": "Measured resin + hardener",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1.1500000000000001,
+        -3.31
+      ]
+    },
+    {
+      "id": "cf-shears",
+      "kind": "shears",
+      "title": "Fabric shears",
+      "description": "Cutting carbon, Kevlar and fiberglass",
+      "rot": 20,
+      "anchor": "SE",
+      "offset": [
+        -1,
+        -2.91
+      ]
+    },
+    {
+      "id": "cf-roller",
+      "kind": "roller",
+      "title": "Laminating roller",
+      "description": "Working out air between plies",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1.1500000000000001,
+        -2.56
+      ]
+    },
+    {
+      "id": "cf-glasses",
+      "kind": "safety-glasses",
+      "title": "Safety glasses",
+      "description": "Eyes + nitrile gloves, always",
+      "rot": -90,
+      "anchor": "SE",
+      "offset": [
+        -0.9,
+        -2.5100000000000002
+      ]
+    },
+    {
+      "id": "cf-sander",
+      "kind": "orbital-sander",
+      "title": "Sander",
+      "description": "Trimming and prepping cured parts",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -1,
+        -2.11
+      ]
+    },
+    {
+      "id": "mold-table",
+      "kind": "mold-table",
+      "rot": -90,
+      "title": "Carbon layup",
+      "description": "Rear-wing element plug mid-layup, ready to bag",
+      "anchor": "SE",
+      "offset": [
+        -2.66,
+        -3.02
+      ]
+    },
+    {
+      "id": "build-bench",
+      "kind": "construction-bench",
+      "rot": 180,
+      "anchor": "SE",
+      "offset": [
+        -4.75,
+        -0.85
+      ]
+    },
+    {
+      "id": "cn-hammer",
+      "kind": "hammer",
+      "title": "Framing hammer",
+      "description": "Framing, forms and demo",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -5.75,
+        -0.9
+      ]
+    },
+    {
+      "id": "cn-level",
+      "kind": "level",
+      "title": "Level",
+      "description": "Plumb, level and grade",
+      "rot": 90,
+      "anchor": "SE",
+      "offset": [
+        -4.9,
+        -0.9500000000000001
+      ]
+    },
+    {
+      "id": "cn-tape",
+      "kind": "tape-measure",
+      "title": "Tape measure",
+      "description": "Layout and takeoffs",
+      "rot": 180,
+      "anchor": "SE",
+      "offset": [
+        -4.15,
+        -0.85
+      ]
+    },
+    {
+      "id": "cn-square",
+      "kind": "speed-square",
+      "title": "Speed square",
+      "description": "Rafter + stair layout",
+      "rot": 0,
+      "anchor": "SE",
+      "offset": [
+        -3.75,
+        -1
+      ]
+    },
+    {
+      "id": "cn-buckets",
+      "kind": "bucket-group",
+      "anchor": "SE",
+      "offset": [
+        -6.69,
+        -0.98
+      ]
+    },
+    {
+      "id": "ext-tools",
+      "kind": "extinguisher",
+      "anchor": "SE",
+      "offset": [
+        -1.08,
+        -10.91
+      ]
+    }
+  ],
+  "wallItems": [
+    {
+      "id": "title-projects",
+      "kind": "title",
+      "wall": "N",
+      "y": 3.98,
+      "label": "PROJECTS",
+      "color": "#f3b92f",
+      "anchor": "NW",
+      "offset": [
+        6.29,
+        0.22
+      ]
+    },
+    {
+      "id": "title-experiences",
+      "kind": "title",
+      "wall": "S",
+      "y": 5.11,
+      "label": "EXPERIENCES",
+      "color": "#f3b92f",
+      "anchor": "SW",
+      "offset": [
+        6.58,
+        -0.22
+      ]
+    },
+    {
+      "id": "flag-cal",
+      "kind": "flag",
+      "wall": "S",
+      "y": 3.27,
+      "title": "UC Berkeley",
+      "color": "#003262",
+      "image": "/media/logos/cal-gold.png",
+      "content": "uc-berkeley",
+      "anchor": "SW",
+      "offset": [
+        12.17,
+        -0.22
+      ],
+      "scale": 1.1
+    },
+    {
+      "id": "flag-miramar",
+      "kind": "flag",
+      "wall": "S",
+      "y": 3.7,
+      "title": "San Diego Miramar College",
+      "color": "#ffffff",
+      "label": "#0e7c86",
+      "image": "/media/logos/miramar.png",
+      "content": "sd-miramar",
+      "scale": 0.6,
+      "anchor": "SW",
+      "offset": [
+        9.81,
+        -0.22
+      ]
+    },
+    {
+      "id": "flag-rbhs",
+      "kind": "flag",
+      "wall": "S",
+      "y": 3.71,
+      "title": "Rancho Bernardo High School",
+      "color": "#ffffff",
+      "label": "#1d2a6b",
+      "image": "/media/logos/rbhs.png",
+      "content": "rbhs",
+      "scale": 0.6,
+      "anchor": "SW",
+      "offset": [
+        8.09,
+        -0.22
+      ]
+    },
+    {
+      "id": "title-tools",
+      "kind": "title",
+      "wall": "E",
+      "y": 4.68,
+      "label": "TOOLS",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -13.3
+      ]
+    },
+    {
+      "id": "sw-solidworks",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 3.8000000000000003,
+      "title": "SolidWorks",
+      "url": "https://www.solidworks.com",
+      "image": "/media/logos/sticker/solidworks.png",
+      "rot": -3,
+      "anchor": "NE",
+      "offset": [
+        -0.8200000000000001,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-autodesk",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 3.5,
+      "title": "Autodesk",
+      "url": "https://www.autodesk.com",
+      "image": "/media/logos/sticker/autodesk.png",
+      "anchor": "NE",
+      "offset": [
+        -2.19,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-blender",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.95,
+      "title": "Blender",
+      "url": "https://www.blender.org",
+      "image": "/media/logos/sticker/blender.png",
+      "rot": 4,
+      "anchor": "NE",
+      "offset": [
+        -1.9100000000000001,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-sketchup",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 3.44,
+      "title": "SketchUp",
+      "url": "https://www.sketchup.com",
+      "image": "/media/logos/sticker/sketchup.png",
+      "anchor": "NE",
+      "offset": [
+        -1.47,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-matlab",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 1.94,
+      "title": "MATLAB",
+      "url": "https://www.mathworks.com/products/matlab.html",
+      "image": "/media/logos/sticker/matlab.png",
+      "rot": -4,
+      "anchor": "NE",
+      "offset": [
+        -0.85,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-realitycapture",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 3.19,
+      "title": "RealityCapture",
+      "url": "https://www.capturingreality.com",
+      "image": "/media/logos/sticker/realitycapture.png",
+      "anchor": "NE",
+      "offset": [
+        -0.77,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-photoshop",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.71,
+      "title": "Photoshop",
+      "url": "https://www.adobe.com/products/photoshop.html",
+      "image": "/media/logos/sticker/photoshop.png",
+      "rot": 3,
+      "anchor": "NE",
+      "offset": [
+        -6.29,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-lightroom",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.65,
+      "title": "Lightroom",
+      "url": "https://www.adobe.com/products/photoshop-lightroom.html",
+      "image": "/media/logos/sticker/lightroom.png",
+      "anchor": "NE",
+      "offset": [
+        -5.57,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-premiere",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.7,
+      "title": "Premiere Pro",
+      "url": "https://www.adobe.com/products/premiere.html",
+      "image": "/media/logos/sticker/premiere.png",
+      "rot": -3,
+      "anchor": "NE",
+      "offset": [
+        -4.88,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-resolve",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.65,
+      "title": "DaVinci Resolve",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "image": "/media/logos/sticker/resolve.png",
+      "anchor": "NE",
+      "offset": [
+        -4.28,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-github",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.9,
+      "title": "GitHub",
+      "url": "https://github.com",
+      "image": "/media/logos/sticker/github.png",
+      "rot": 4,
+      "anchor": "NE",
+      "offset": [
+        -1.24,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-vscode",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.5,
+      "title": "VS Code",
+      "url": "https://code.visualstudio.com",
+      "image": "/media/logos/sticker/vscode.png",
+      "anchor": "NE",
+      "offset": [
+        -0.85,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-chatgpt",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.46,
+      "title": "ChatGPT",
+      "url": "https://chatgpt.com",
+      "image": "/media/logos/sticker/chatgpt.png",
+      "anchor": "NE",
+      "offset": [
+        -3.41,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-claude",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.05,
+      "title": "Claude",
+      "url": "https://claude.ai",
+      "image": "/media/logos/sticker/claude.png",
+      "rot": -4,
+      "anchor": "NE",
+      "offset": [
+        -3,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-gemini",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.63,
+      "title": "Gemini",
+      "url": "https://gemini.google.com",
+      "image": "/media/logos/sticker/gemini.png",
+      "anchor": "NE",
+      "offset": [
+        -2.82,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-deepseek",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 1.84,
+      "title": "DeepSeek",
+      "url": "https://www.deepseek.com",
+      "image": "/media/logos/sticker/deepseek.png",
+      "rot": 3,
+      "anchor": "NE",
+      "offset": [
+        -2.29,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-openrouter",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.3000000000000003,
+      "title": "OpenRouter",
+      "url": "https://openrouter.ai",
+      "image": "/media/logos/sticker/openrouter.png",
+      "anchor": "NE",
+      "offset": [
+        -1.6500000000000001,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-hermes",
+      "kind": "sticker",
+      "wall": "N",
+      "y": 2.42,
+      "title": "Hermes Agent",
+      "url": "https://hermes-agent.nousresearch.com/",
+      "image": "/media/logos/sticker/hermes.png",
+      "rot": -3,
+      "anchor": "NE",
+      "offset": [
+        -2.32,
+        0.22
+      ]
+    },
+    {
+      "id": "sw-inventor",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 2.4,
+      "title": "Autodesk Inventor",
+      "url": "https://www.autodesk.com/products/inventor",
+      "image": "/media/logos/sticker/inventor.png",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        0.9
+      ]
+    },
+    {
+      "id": "sw-fusion",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 2.99,
+      "title": "Fusion",
+      "url": "https://www.autodesk.com/products/fusion-360",
+      "image": "/media/logos/sticker/fusion.png",
+      "rot": 3,
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        0.56
+      ]
+    },
+    {
+      "id": "sw-revit",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 2.45,
+      "title": "Revit",
+      "url": "https://www.autodesk.com/products/revit",
+      "image": "/media/logos/sticker/revit.png",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        1.62
+      ]
+    },
+    {
+      "id": "sw-c4d",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 2.42,
+      "title": "Cinema 4D",
+      "url": "https://www.maxon.net/cinema-4d",
+      "image": "/media/logos/sticker/c4d.png",
+      "rot": -3,
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        2.52
+      ]
+    },
+    {
+      "id": "sw-python",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 1.8,
+      "title": "Python",
+      "url": "https://www.python.org",
+      "image": "/media/logos/sticker/python.png",
+      "rot": -3,
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        1.16
+      ]
+    },
+    {
+      "id": "sw-cpp",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 1.81,
+      "title": "C++",
+      "url": "https://isocpp.org",
+      "image": "/media/logos/sticker/cpp.png",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        1.72
+      ]
+    },
+    {
+      "id": "sw-excel",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 1.9,
+      "title": "Excel",
+      "url": "https://www.microsoft.com/microsoft-365/excel",
+      "image": "/media/logos/sticker/excel.png",
+      "rot": 4,
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        2.45
+      ]
+    },
+    {
+      "id": "sw-autocad",
+      "kind": "sticker",
+      "wall": "E",
+      "y": 1.78,
+      "title": "AutoCAD",
+      "url": "https://www.autodesk.com/products/autocad",
+      "image": "/media/logos/sticker/autocad.png",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        3.09
+      ]
+    },
+    {
+      "id": "sign-air",
+      "kind": "sign",
+      "wall": "E",
+      "y": 2.45,
+      "label": "COMPRESSED AIR\nDRAIN TANK DAILY",
+      "color": "#f3b92f",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        9.36
+      ],
+      "scale": 0.6
+    },
+    {
+      "id": "sign-weld",
+      "kind": "sign",
+      "wall": "E",
+      "y": 1.8,
+      "label": "WELDING AREA\nEYE PROTECTION",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -11.93
+      ],
+      "scale": 0.6
+    },
+    {
+      "id": "area-computer",
+      "kind": "sign",
+      "wall": "E",
+      "y": 3.04,
+      "label": "COMPUTER",
+      "color": "#f3b92f",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        1.6600000000000001
+      ]
+    },
+    {
+      "id": "area-photo",
+      "kind": "sign",
+      "wall": "N",
+      "y": 3.33,
+      "label": "PHOTO / VIDEO",
+      "color": "#f3b92f",
+      "anchor": "NE",
+      "offset": [
+        -5.75,
+        0.22
+      ]
+    },
+    {
+      "id": "area-mechanic",
+      "kind": "sign",
+      "wall": "E",
+      "y": 3.17,
+      "label": "MECHANIC",
+      "color": "#f3b92f",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        7.78
+      ]
+    },
+    {
+      "id": "area-air",
+      "kind": "sign",
+      "wall": "E",
+      "y": 3.14,
+      "label": "AIR + BLAST",
+      "color": "#f3b92f",
+      "anchor": "NE",
+      "offset": [
+        -0.22,
+        10.950000000000001
+      ]
+    },
+    {
+      "id": "area-welding",
+      "kind": "sign",
+      "wall": "E",
+      "y": 3.08,
+      "label": "WELDING",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -11.88
+      ]
+    },
+    {
+      "id": "area-wood",
+      "kind": "sign",
+      "wall": "E",
+      "y": 3.08,
+      "label": "WOODWORKING",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.76
+      ]
+    },
+    {
+      "id": "area-electronics",
+      "kind": "sign",
+      "wall": "E",
+      "y": 3.04,
+      "label": "ELECTRONICS",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -5.36
+      ]
+    },
+    {
+      "id": "area-composites",
+      "kind": "sign",
+      "wall": "E",
+      "y": 2.97,
+      "label": "COMPOSITES",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -3.04
+      ]
+    },
+    {
+      "id": "area-construction",
+      "kind": "sign",
+      "wall": "S",
+      "y": 3.13,
+      "label": "CONSTRUCTION",
+      "color": "#f3b92f",
+      "anchor": "SE",
+      "offset": [
+        -4.8500000000000005,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-blower",
+      "kind": "leaf-blower",
+      "title": "Leaf blower",
+      "description": "Site cleanup",
+      "wall": "S",
+      "y": 1.59,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -4.74,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-chainsaw",
+      "kind": "chainsaw",
+      "title": "Chainsaw",
+      "description": "Tree work + rough cutting",
+      "wall": "S",
+      "y": 2.13,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -4.62,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-hedge",
+      "kind": "hedge-trimmer",
+      "title": "Hedge trimmer",
+      "description": "Landscape maintenance",
+      "wall": "S",
+      "y": 1.75,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -3.71,
+        -0.22
+      ],
+      "rot": -90
+    },
+    {
+      "id": "cn-weed",
+      "kind": "weed-eater",
+      "title": "String trimmer",
+      "description": "Edging + clearing",
+      "wall": "S",
+      "y": 1.42,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -3.3000000000000003,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-shovel",
+      "kind": "shovel",
+      "title": "Shovel",
+      "description": "Trenching and grading",
+      "wall": "S",
+      "y": 0.95,
+      "inset": 0.02,
+      "anchor": "SE",
+      "offset": [
+        -9.7,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-rake",
+      "kind": "rake",
+      "title": "Rake",
+      "description": "Spreading base + soil",
+      "wall": "S",
+      "y": 1.05,
+      "inset": 0.02,
+      "anchor": "SE",
+      "offset": [
+        -9.2,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-pick",
+      "kind": "pickaxe",
+      "title": "Pickaxe",
+      "description": "Hardpan and roots",
+      "wall": "S",
+      "y": 1.2,
+      "inset": 0.02,
+      "anchor": "SE",
+      "offset": [
+        -6.95,
+        -0.22
+      ]
+    },
+    {
+      "id": "cn-sledge",
+      "kind": "sledgehammer",
+      "title": "Sledgehammer",
+      "description": "Stakes + demolition",
+      "wall": "S",
+      "y": 1.2,
+      "inset": 0.02,
+      "anchor": "SE",
+      "offset": [
+        -6.55,
+        -0.22
+      ]
+    },
+    {
+      "id": "peg-saw",
+      "kind": "hang-saw",
+      "wall": "E",
+      "y": 1.56,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -9.4
+      ],
+      "title": "Hand saw"
+    },
+    {
+      "id": "peg-hammer",
+      "kind": "hang-hammer",
+      "wall": "E",
+      "y": 1.5,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -9
+      ],
+      "title": "Claw hammer"
+    },
+    {
+      "id": "peg-clamp-1",
+      "kind": "hang-clamp",
+      "wall": "E",
+      "y": 1.5,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.700000000000001
+      ],
+      "title": "Bar clamp"
+    },
+    {
+      "id": "peg-clamp-2",
+      "kind": "hang-clamp",
+      "wall": "E",
+      "y": 1.5,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.53
+      ],
+      "title": "Bar clamp"
+    },
+    {
+      "id": "peg-clamp-3",
+      "kind": "hang-clamp",
+      "wall": "E",
+      "y": 1.5,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.36
+      ],
+      "title": "Bar clamp"
+    },
+    {
+      "id": "peg-level",
+      "kind": "hang-level",
+      "wall": "E",
+      "y": 1.98,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.6
+      ],
+      "title": "24\" level"
+    },
+    {
+      "id": "peg-mallet",
+      "kind": "hang-mallet",
+      "wall": "E",
+      "y": 1.52,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -7.9
+      ],
+      "title": "Rubber mallet"
+    },
+    {
+      "id": "peg-chisels",
+      "kind": "chisel-rack",
+      "wall": "E",
+      "y": 1.62,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -9.450000000000001
+      ],
+      "title": "Chisel set"
+    },
+    {
+      "id": "peg-drivers",
+      "kind": "screwdriver-rack",
+      "wall": "E",
+      "y": 1.62,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -9
+      ],
+      "title": "Screwdrivers"
+    },
+    {
+      "id": "peg-square",
+      "kind": "hang-square",
+      "wall": "E",
+      "y": 1.64,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.55
+      ],
+      "title": "Speed square"
+    },
+    {
+      "id": "peg-tape",
+      "kind": "hang-tape",
+      "wall": "E",
+      "y": 1.66,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -8.2
+      ],
+      "title": "Tape measure"
+    },
+    {
+      "id": "peg-clamp-4",
+      "kind": "hang-clamp",
+      "wall": "E",
+      "y": 1.5,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -7.9
+      ],
+      "title": "Bar clamp"
+    },
+    {
+      "id": "peg-clamp-5",
+      "kind": "hang-clamp",
+      "wall": "E",
+      "y": 1.5,
+      "inset": 0.51,
+      "anchor": "SE",
+      "offset": [
+        -0.22,
+        -7.73
+      ],
+      "title": "Bar clamp"
+    },
+    {
+      "id": "us-flag",
+      "kind": "us-flag",
+      "wall": "W",
+      "y": 5.39,
+      "inset": 0.85,
+      "anchor": "SW",
+      "offset": [
+        0.22,
+        -9.870000000000001
+      ]
+    }
+  ],
+  "migrations": [
+    "hung-tools-and-flag"
+  ]
+}

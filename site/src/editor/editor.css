@@ -1,0 +1,41 @@
+/* Dev-only layout editor chrome. Plain, dense, out of the way. */
+.ed { position: fixed; inset: 0; pointer-events: none; font: 13px/1.35 system-ui, sans-serif; color: #e6edf5; z-index: 50; }
+.ed button, .ed input, .ed select { font: inherit; color: inherit; }
+.ed button { pointer-events: auto; background: #1e2836; border: 1px solid #334155; border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+.ed button:hover:not(:disabled) { background: #273447; }
+.ed button:disabled { opacity: .4; cursor: default; }
+.ed button.on { background: #0c4a6e; border-color: #38bdf8; }
+.ed-bar { pointer-events: auto; position: absolute; top: 0; left: 0; right: 0; display: flex; gap: 8px; align-items: center; padding: 8px 10px; background: #0f172acc; border-bottom: 1px solid #1e293b; backdrop-filter: blur(6px); }
+.ed-brand { margin-right: 6px; letter-spacing: .02em; }
+.ed-seg { display: flex; }
+.ed-seg button { border-radius: 0; margin-left: -1px; }
+.ed-seg button:first-child { border-radius: 6px 0 0 6px; }
+.ed-seg button:last-child { border-radius: 0 6px 6px 0; }
+.ed-save.dirty { background: #854d0e; border-color: #f59e0b; }
+.ed-primary { background: #166534 !important; border-color: #22c55e !important; }
+.ed-danger { background: #7f1d1d !important; border-color: #ef4444 !important; }
+.ed-status { color: #94a3b8; font-size: 12px; }
+.ed-spacer { flex: 1; }
+.ed-panel { pointer-events: auto; position: absolute; top: 54px; bottom: 34px; width: 250px; overflow: auto; background: #0f172ae6; border: 1px solid #1e293b; border-radius: 10px; padding: 10px 12px; }
+.ed-panel h3 { margin: 2px 0 8px; font-size: 14px; }
+.ed-palette { left: 10px; width: 200px; }
+.ed-inspector { right: 10px; width: 270px; }
+.ed-group { margin-bottom: 4px; }
+.ed-group-h { width: 100%; text-align: left; display: flex; justify-content: space-between; font-weight: 600; }
+.ed-group-h span { color: #64748b; font-weight: 400; }
+.ed-kinds { display: grid; gap: 3px; padding: 4px 0 6px 8px; }
+.ed-kinds button { text-align: left; background: transparent; border-color: transparent; padding: 3px 8px; }
+.ed-field { display: grid; gap: 3px; margin-bottom: 8px; }
+.ed-field > span { color: #94a3b8; font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
+.ed-field input[type=text], .ed-field input[type=number], .ed-field select { pointer-events: auto; width: 100%; box-sizing: border-box; background: #020617; border: 1px solid #334155; border-radius: 6px; padding: 5px 7px; }
+.ed-field input[type=color] { pointer-events: auto; width: 44px; height: 28px; padding: 0; border: 1px solid #334155; border-radius: 6px; background: none; }
+.ed-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+.ed-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; }
+.ed-grid3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 0 6px; }
+.ed-note { color: #94a3b8; font-size: 12px; margin: 0 0 10px; }
+.ed-id { color: #475569; font-size: 11px; margin-top: 10px; }
+.ed-wide { width: 100%; }
+.ed-help { position: absolute; bottom: 0; left: 0; right: 0; text-align: center; padding: 7px; font-size: 12px; color: #94a3b8; background: #0f172acc; }
+.dev-pill { position: fixed; left: 12px; bottom: 12px; z-index: 60; display: flex; gap: 6px; align-items: center; padding: 6px; background: #0f172ae6; border: 1px solid #334155; border-radius: 10px; font: 12px system-ui, sans-serif; color: #e6edf5; }
+.dev-pill span { font-weight: 700; color: #f59e0b; padding: 0 4px; }
+.dev-pill button { font: inherit; color: inherit; background: #1e2836; border: 1px solid #334155; border-radius: 6px; padding: 5px 9px; cursor: pointer; }
