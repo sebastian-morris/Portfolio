@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useStore, isTouch } from '../store'
 import { enterPlay } from '../controls'
 import { SITE } from '../data/site'
-import { sectionAt } from '../layout'
+import { findItem, roleOf, sectionAt } from '../layout'
 import { playerPose } from '../scene/registry'
 import type { SectionId } from '../types'
 
@@ -88,7 +88,12 @@ export function Paused() {
 
 /** Crosshair, current area, and a small hint while walking. */
 export function Hud() {
-  const hovered = useStore((s) => s.hovered)
+  const target = useStore((s) => {
+    const it = s.hovered ? findItem(s.layout, s.hovered) : undefined
+    if (!it) return ''
+    const r = roleOf(it)
+    return r === 'exhibit' || r === 'link' ? 'open' : 'info'
+  })
   const L = useStore((s) => s.layout)
   const [area, setArea] = useState<SectionId>('projects')
 
@@ -99,7 +104,13 @@ export function Hud() {
 
   return (
     <>
-      <div className={`crosshair ${hovered ? 'on' : ''}`} aria-hidden />
+      <div className={`crosshair ${target ? `on-${target}` : ''}`} aria-hidden>
+        <i className="ch-n" />
+        <i className="ch-s" />
+        <i className="ch-e" />
+        <i className="ch-w" />
+        <i className="ch-dot" />
+      </div>
       <div className="area-chip">{SECTION_NAME[area]}</div>
       {!isTouch && <div className="hud-hint">M · map & list &nbsp;·&nbsp; Esc · pause</div>}
     </>

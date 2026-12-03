@@ -11,6 +11,6 @@ export const SITE = {
     { label: 'GitHub', url: 'https://github.com/sebastian-morris' },
     { label: 'Email', url: 'mailto:sebastian.r.morris@gmail.com' },
     { label: 'Phone', url: 'tel:+18584149943' },
-    { label: 'Sebs Productions', url: 'https://www.sebsproductions.com' },
+    { label: 'Morris Productions', url: 'https://www.sebsproductions.com' },
   ],
 }

@@ -9,6 +9,7 @@ import * as D from './decor'
 import * as X from './scenes'
 import * as C from './construction'
 import * as G from './pegtools'
+import * as P from './powertools'
 import { USFlag, US_FLAG_W, US_FLAG_H } from './usflag'
 
 export type Group = 'Vehicles' | 'Exhibits' | 'Stations' | 'Tools' | 'Hanging' | 'Decor' | 'Wall'
@@ -158,6 +159,9 @@ export const CATALOG: Record<string, KindDef> = {
   wheelbarrow: floorTool('Wheelbarrow', C.Wheelbarrow, [0.7, 0.68, 1.6], true),
   'plate-compactor': floorTool('Plate compactor', C.PlateCompactor, [0.5, 0.95, 1.02], true),
   bucket: floorTool('Bucket', T.Bucket, [0.32, 0.4, 0.32]),
+  'concrete-saw': { ...floorTool('Concrete saw', P.ConcreteSaw, [0.9, 0.42, 0.36]), center: [0, -0.02] },
+  jackhammer: floorTool('Jackhammer', P.Jackhammer, [0.62, 1.05, 0.42], true),
+  rototiller: { ...floorTool('Rototiller', P.Rototiller, [0.66, 1.0, 1.72], true), center: [0, -0.34] },
   // ---------------- hanging tools (wall items; size = drawn [w, h, depth])
   chainsaw: hung('Chainsaw', C.Chainsaw, [0.91, 0.3, 0.26]),
   'leaf-blower': hung('Leaf blower', C.LeafBlower, [1.2, 0.52, 0.3]),
@@ -167,6 +171,10 @@ export const CATALOG: Record<string, KindDef> = {
   rake: hung('Bow rake', C.Rake, [0.4, 1.64, 0.14]),
   pickaxe: hung('Pickaxe', C.Pickaxe, [0.64, 0.96, 0.08]),
   sledgehammer: hung('Sledgehammer', C.Sledgehammer, [0.21, 0.93, 0.08]),
+  'worm-saw': hung('Worm-drive circular saw', P.CircularSaw, [0.56, 0.33, 0.22]),
+  'power-drill': hung('Cordless drill', P.PowerDrill, [0.3, 0.27, 0.11]),
+  'framing-hammer': hung('Framing hammer', P.FramingHammer, [0.21, 0.42, 0.06]),
+  'drilling-hammer': hung('Drilling hammer', P.DrillingHammer, [0.16, 0.31, 0.07]),
   'hang-hammer': hung('Claw hammer', G.HammerHung, [0.17, 0.34, 0.06]),
   'hang-mallet': hung('Rubber mallet', G.MalletHung, [0.12, 0.34, 0.08]),
   'hang-saw': hung('Hand saw', G.HandSawHung, [0.19, 0.67, 0.05]),

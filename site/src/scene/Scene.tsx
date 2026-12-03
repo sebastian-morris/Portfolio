@@ -3,6 +3,7 @@ import { Canvas } from '@react-three/fiber'
 import { Physics } from '@react-three/rapier'
 import { EffectComposer, Outline, Selection } from '@react-three/postprocessing'
 import { useStore } from '../store'
+import { findItem, roleOf } from '../layout'
 import { Warehouse } from './Warehouse'
 import { Items } from './Placed'
 import { Player } from './Player'
@@ -15,6 +16,13 @@ const EditorScene = import.meta.env.DEV ? lazy(() => import('../editor/EditorSce
 export function Scene() {
   const mode = useStore((s) => s.mode)
   const editing = mode === 'edit'
+  // outline colour follows what's under the crosshair: yellow if it opens something, white if not
+  const clickable = useStore((s) => {
+    const it = s.hovered ? findItem(s.layout, s.hovered) : undefined
+    const r = it ? roleOf(it) : 'decor'
+    return r === 'exhibit' || r === 'link'
+  })
+  const edge = editing ? 0x38bdf8 : clickable ? 0xffc21a : 0xffffff
 
   return (
     <Canvas
@@ -35,8 +43,8 @@ export function Scene() {
             blur
             edgeStrength={editing ? 6 : 9}
             width={1400}
-            visibleEdgeColor={editing ? 0x38bdf8 : 0xfff3b0}
-            hiddenEdgeColor={editing ? 0x38bdf8 : 0xffd36b}
+            visibleEdgeColor={edge}
+            hiddenEdgeColor={edge}
             xRay={false}
           />
         </EffectComposer>

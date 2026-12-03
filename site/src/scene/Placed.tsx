@@ -5,7 +5,7 @@ import { Select } from '@react-three/postprocessing'
 import * as THREE from 'three'
 import { useStore } from '../store'
 import { kindDef } from '../models/catalog'
-import { LitProvider } from '../models/toon'
+import { LitProvider, type Lit } from '../models/toon'
 import { DEG, findItem, isWallItem, placeAt, roleOf, round, wallYaw, worldXZ } from '../layout'
 import { registry } from './registry'
 import { Merged } from './Merged'
@@ -63,7 +63,9 @@ const PlacedItem = memo(function PlacedItem({ id }: { id: string }) {
   const def = item ? kindDef(item.kind) : null
   const role = item ? roleOf(item) : 'decor'
   const interactive = role !== 'decor'
-  const lit = (hovered && interactive) || selected
+  // things that open something glow yellow; label-only things just lift white
+  const clickable = role === 'exhibit' || role === 'link'
+  const lit: Lit = selected ? true : hovered && interactive ? (clickable ? 'open' : 'info') : false
 
   // positions only depend on the building corners, so items don't re-render on unrelated edits
   const [x, z] = useMemo(() => (item ? worldXZ(item, { building } as Layout) : [0, 0]), [item, building])
@@ -72,7 +74,7 @@ const PlacedItem = memo(function PlacedItem({ id }: { id: string }) {
   useFrame((_, dt) => {
     const g = inner.current
     if (!g) return
-    const target = hovered && interactive ? HOVER_SCALE : 1
+    const target = hovered && clickable ? HOVER_SCALE : 1
     const k = 1 - Math.exp(-dt * 14)
     g.scale.setScalar(THREE.MathUtils.lerp(g.scale.x, target, k))
   })
@@ -155,7 +157,7 @@ const PlacedItem = memo(function PlacedItem({ id }: { id: string }) {
   const showLabel = hovered && interactive && mode === 'play'
 
   // re-bake merged geometry only when something visual changes (not on moves)
-  const bakeKey = `${lit ? 1 : 0}|${item.kind}|${item.color ?? ''}|${item.label ?? ''}|${item.image ?? ''}|${wall ? item.wall : ''}`
+  const bakeKey = `${lit === false ? 0 : lit}|${item.kind}|${item.color ?? ''}|${item.label ?? ''}|${item.image ?? ''}|${wall ? item.wall : ''}`
   const content = (
     <group ref={inner}>
       <group scale={s}>
@@ -179,10 +181,10 @@ const PlacedItem = memo(function PlacedItem({ id }: { id: string }) {
       >
         {wall ? (
           <group rotation={[0, 0, rot]}>
-            <Select enabled={lit}>{content}</Select>
+            <Select enabled={lit !== false}>{content}</Select>
           </group>
         ) : (
-          <Select enabled={lit}>{content}</Select>
+          <Select enabled={lit !== false}>{content}</Select>
         )}
         {selected && !wall && <Footprint size={def.size} s={s} center={def.center} />}
       </group>

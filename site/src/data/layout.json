@@ -294,7 +294,7 @@
       "id": "sebs-productions",
       "kind": "photo-backdrop",
       "rot": 180,
-      "title": "Sebs Productions",
+      "title": "Morris Productions",
       "content": "sebs-productions",
       "anchor": "SW",
       "offset": [
@@ -1390,8 +1390,8 @@
       "rot": -90,
       "anchor": "SE",
       "offset": [
-        -1,
-        -5.4
+        -1.01,
+        -2.11
       ]
     },
     {
@@ -1402,8 +1402,8 @@
       "rot": -90,
       "anchor": "SE",
       "offset": [
-        -1.05,
-        -5.8500000000000005
+        -1.06,
+        -2.56
       ]
     },
     {
@@ -1414,8 +1414,8 @@
       "rot": -90,
       "anchor": "SE",
       "offset": [
-        -1,
-        -5.05
+        -1.01,
+        -1.76
       ]
     },
     {
@@ -1424,8 +1424,8 @@
       "rot": -90,
       "anchor": "SE",
       "offset": [
-        -1,
-        -2.96
+        -1.04,
+        -5.15
       ]
     },
     {
@@ -1436,8 +1436,8 @@
       "rot": -90,
       "anchor": "SE",
       "offset": [
-        -0.9500000000000001,
-        -3.7600000000000002
+        -0.99,
+        -5.95
       ]
     },
     {
@@ -1448,8 +1448,8 @@
       "rot": 0,
       "anchor": "SE",
       "offset": [
-        -1.1500000000000001,
-        -3.31
+        -1.19,
+        -5.5
       ]
     },
     {
@@ -1460,8 +1460,8 @@
       "rot": 20,
       "anchor": "SE",
       "offset": [
-        -1,
-        -2.91
+        -1.04,
+        -5.1000000000000005
       ]
     },
     {
@@ -1472,8 +1472,8 @@
       "rot": 0,
       "anchor": "SE",
       "offset": [
-        -1.1500000000000001,
-        -2.56
+        -1.19,
+        -4.75
       ]
     },
     {
@@ -1484,8 +1484,8 @@
       "rot": -90,
       "anchor": "SE",
       "offset": [
-        -0.9,
-        -2.5100000000000002
+        -0.9400000000000001,
+        -4.7
       ]
     },
     {
@@ -1496,20 +1496,20 @@
       "rot": 0,
       "anchor": "SE",
       "offset": [
-        -1,
-        -2.11
+        -1.04,
+        -4.3
       ]
     },
     {
       "id": "mold-table",
       "kind": "mold-table",
-      "rot": -90,
+      "rot": 90,
       "title": "Carbon layup",
       "description": "Rear-wing element plug mid-layup, ready to bag",
       "anchor": "SE",
       "offset": [
-        -2.66,
-        -3.02
+        -3.02,
+        -5.12
       ]
     },
     {
@@ -1518,8 +1518,8 @@
       "rot": 180,
       "anchor": "SE",
       "offset": [
-        -4.75,
-        -0.85
+        -4.08,
+        -0.77
       ]
     },
     {
@@ -1530,8 +1530,8 @@
       "rot": 90,
       "anchor": "SE",
       "offset": [
-        -5.75,
-        -0.9
+        -5.08,
+        -0.8200000000000001
       ]
     },
     {
@@ -1542,8 +1542,8 @@
       "rot": 90,
       "anchor": "SE",
       "offset": [
-        -4.9,
-        -0.9500000000000001
+        -4.23,
+        -0.87
       ]
     },
     {
@@ -1554,8 +1554,8 @@
       "rot": 180,
       "anchor": "SE",
       "offset": [
-        -4.15,
-        -0.85
+        -3.48,
+        -0.77
       ]
     },
     {
@@ -1566,8 +1566,8 @@
       "rot": 0,
       "anchor": "SE",
       "offset": [
-        -3.75,
-        -1
+        -3.08,
+        -0.92
       ]
     },
     {
@@ -1575,9 +1575,10 @@
       "kind": "bucket-group",
       "anchor": "SE",
       "offset": [
-        -6.69,
-        -0.98
-      ]
+        -7.04,
+        -1
+      ],
+      "rot": 30
     },
     {
       "id": "ext-tools",
@@ -1586,6 +1587,43 @@
       "offset": [
         -1.08,
         -10.91
+      ]
+    },
+    {
+      "id": "cn-concrete-saw",
+      "kind": "concrete-saw",
+      "title": "Concrete saw",
+      "description": "14\" cut-off saw for slabs, pavers and curbs",
+      "rot": 180,
+      "y": 0.26,
+      "anchor": "SE",
+      "offset": [
+        -4.58,
+        -0.92
+      ]
+    },
+    {
+      "id": "cn-jackhammer",
+      "kind": "jackhammer",
+      "title": "Jackhammer",
+      "description": "Breaking out old concrete and footings",
+      "rot": 30,
+      "anchor": "SE",
+      "offset": [
+        -7.65,
+        -0.4
+      ]
+    },
+    {
+      "id": "bay-tiller",
+      "kind": "rototiller",
+      "title": "Honda rototiller",
+      "description": "Rear-tine tiller for breaking ground before planting",
+      "rot": -80,
+      "anchor": "SW",
+      "offset": [
+        4.9,
+        -3.45
       ]
     }
   ],
@@ -2172,7 +2210,7 @@
       "anchor": "SE",
       "offset": [
         -0.22,
-        -5.36
+        -2.07
       ]
     },
     {
@@ -2185,7 +2223,7 @@
       "anchor": "SE",
       "offset": [
         -0.22,
-        -3.04
+        -5.23
       ]
     },
     {
@@ -2197,7 +2235,7 @@
       "color": "#f3b92f",
       "anchor": "SE",
       "offset": [
-        -4.8500000000000005,
+        -4.18,
         -0.22
       ]
     },
@@ -2211,7 +2249,7 @@
       "inset": 0.505,
       "anchor": "SE",
       "offset": [
-        -4.74,
+        -4.07,
         -0.22
       ]
     },
@@ -2225,7 +2263,7 @@
       "inset": 0.505,
       "anchor": "SE",
       "offset": [
-        -4.62,
+        -3.95,
         -0.22
       ]
     },
@@ -2239,7 +2277,7 @@
       "inset": 0.505,
       "anchor": "SE",
       "offset": [
-        -3.71,
+        -3.04,
         -0.22
       ],
       "rot": -90
@@ -2254,7 +2292,7 @@
       "inset": 0.505,
       "anchor": "SE",
       "offset": [
-        -3.3000000000000003,
+        -2.63,
         -0.22
       ]
     },
@@ -2264,13 +2302,14 @@
       "title": "Shovel",
       "description": "Trenching and grading",
       "wall": "S",
-      "y": 0.95,
+      "y": 1.58,
       "inset": 0.02,
       "anchor": "SE",
       "offset": [
-        -9.7,
+        -6.0600000000000005,
         -0.22
-      ]
+      ],
+      "rot": -180
     },
     {
       "id": "cn-rake",
@@ -2278,13 +2317,14 @@
       "title": "Rake",
       "description": "Spreading base + soil",
       "wall": "S",
-      "y": 1.05,
+      "y": 1.4000000000000001,
       "inset": 0.02,
       "anchor": "SE",
       "offset": [
-        -9.2,
+        -6.41,
         -0.22
-      ]
+      ],
+      "rot": -180
     },
     {
       "id": "cn-pick",
@@ -2292,11 +2332,11 @@
       "title": "Pickaxe",
       "description": "Hardpan and roots",
       "wall": "S",
-      "y": 1.2,
+      "y": 2.05,
       "inset": 0.02,
       "anchor": "SE",
       "offset": [
-        -6.95,
+        -6.24,
         -0.22
       ]
     },
@@ -2306,11 +2346,11 @@
       "title": "Sledgehammer",
       "description": "Stakes + demolition",
       "wall": "S",
-      "y": 1.2,
+      "y": 1.92,
       "inset": 0.02,
       "anchor": "SE",
       "offset": [
-        -6.55,
+        -6.5600000000000005,
         -0.22
       ]
     },
@@ -2494,9 +2534,66 @@
         0.22,
         -9.870000000000001
       ]
+    },
+    {
+      "id": "cn-skilsaw",
+      "kind": "worm-saw",
+      "wall": "S",
+      "y": 2.08,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -5.18,
+        -0.22
+      ],
+      "title": "Skilsaw",
+      "description": "Worm-drive circular saw for framing and form boards"
+    },
+    {
+      "id": "cn-drill",
+      "kind": "power-drill",
+      "wall": "S",
+      "y": 1.6,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -5.55,
+        -0.22
+      ],
+      "title": "Cordless drill",
+      "description": "Drilling and driving on every job"
+    },
+    {
+      "id": "cn-framing-hammer",
+      "kind": "framing-hammer",
+      "wall": "S",
+      "y": 1.5,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -5.15,
+        -0.22
+      ],
+      "title": "Framing hammer",
+      "description": "16\" steel, straight claw"
+    },
+    {
+      "id": "cn-drilling-hammer",
+      "kind": "drilling-hammer",
+      "wall": "S",
+      "y": 1.46,
+      "inset": 0.505,
+      "anchor": "SE",
+      "offset": [
+        -4.88,
+        -0.22
+      ],
+      "title": "Drilling hammer",
+      "description": "3 lb, for stakes and chisels"
     }
   ],
   "migrations": [
-    "hung-tools-and-flag"
+    "hung-tools-and-flag",
+    "power-tools-and-tiller"
   ]
 }

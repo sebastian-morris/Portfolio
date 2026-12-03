@@ -18,12 +18,28 @@ const ramp = (() => {
 
 const matCache = new Map<string, THREE.MeshToonMaterial>()
 
-export function toon(color: string, lit = false, map?: THREE.Texture): THREE.MeshToonMaterial {
-  const key = `${color}|${lit ? 1 : 0}|${map?.uuid ?? ''}`
+/**
+ * How a hovered object is highlighted:
+ * - `info`: has a label but opens nothing → a soft white lift
+ * - `open`: opens a panel or a link → a warm yellow glow
+ * `true` (editor selection) brightens in the object's own colour.
+ */
+export type Lit = boolean | 'info' | 'open'
+
+const GLOW = new THREE.Color('#ffc21a')
+
+export function toon(color: string, lit: Lit = false, map?: THREE.Texture): THREE.MeshToonMaterial {
+  const key = `${color}|${lit === false ? 0 : lit}|${map?.uuid ?? ''}`
   let m = matCache.get(key)
   if (!m) {
     m = new THREE.MeshToonMaterial({ color, gradientMap: ramp, map: map ?? null })
-    if (lit) {
+    if (lit === 'open') {
+      m.emissive = new THREE.Color(color).lerp(GLOW, 0.75)
+      m.emissiveIntensity = 0.55
+    } else if (lit === 'info') {
+      m.emissive = new THREE.Color('#ffffff')
+      m.emissiveIntensity = 0.22
+    } else if (lit) {
       m.emissive = new THREE.Color(color)
       m.emissiveIntensity = 0.45
     }
@@ -46,8 +62,8 @@ export function flat(color: string, opts: { transparent?: boolean; opacity?: num
 }
 
 /** Whether the surrounding object is highlighted (hovered). Models read this. */
-const LitContext = createContext(false)
-export function LitProvider({ lit, children }: { lit: boolean; children: ReactNode }) {
+const LitContext = createContext<Lit>(false)
+export function LitProvider({ lit, children }: { lit: Lit; children: ReactNode }) {
   return <LitContext.Provider value={lit}>{children}</LitContext.Provider>
 }
 export function useMat() {

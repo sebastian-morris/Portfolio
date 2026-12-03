@@ -76,12 +76,26 @@ kbd {
 .resume-tap { border: 0; font-size: 22px; font-weight: 600; }
 
 /* ---------- HUD ---------- */
+/* crosshair: four arms around a small gap plus a centre dot, each white with a dark edge so it reads on any surface */
 .crosshair {
-  position: fixed; left: 50%; top: 50%; width: 10px; height: 10px; margin: -5px 0 0 -5px; z-index: 10;
-  border-radius: 50%; background: #fff; border: 2px solid var(--ink); pointer-events: none;
-  transition: transform 0.12s, background 0.12s;
+  --ch: #fff; --arm: 8px; --gap: 5px; --th: 3px;
+  position: fixed; left: 50%; top: 50%; width: 0; height: 0; z-index: 10; pointer-events: none;
+  transition: transform 0.12s;
 }
-.crosshair.on { transform: scale(1.7); background: var(--yellow); }
+.crosshair i {
+  position: absolute; background: var(--ch); border-radius: 2px;
+  box-shadow: 0 0 0 1.5px rgba(31, 38, 48, 0.85);
+  transition: background 0.12s;
+}
+.crosshair .ch-n, .crosshair .ch-s { width: var(--th); height: var(--arm); left: calc(var(--th) / -2); }
+.crosshair .ch-e, .crosshair .ch-w { height: var(--th); width: var(--arm); top: calc(var(--th) / -2); }
+.crosshair .ch-n { bottom: var(--gap); }
+.crosshair .ch-s { top: var(--gap); }
+.crosshair .ch-w { right: var(--gap); }
+.crosshair .ch-e { left: var(--gap); }
+.crosshair .ch-dot { width: 4px; height: 4px; left: -2px; top: -2px; border-radius: 50%; }
+.crosshair.on-info { transform: scale(1.15); }
+.crosshair.on-open { --ch: var(--yellow); transform: scale(1.35); }
 .area-chip {
   position: fixed; top: 14px; left: 14px; z-index: 10; pointer-events: none;
   padding: 6px 14px; background: var(--paper); border: var(--line); border-radius: 12px; box-shadow: 0 3px 0 var(--ink);

@@ -76,6 +76,22 @@ const PEGBOARD: { id: string; kind: string; title: string; along: number; y: num
   { id: 'peg-clamp-5', kind: 'hang-clamp', title: 'Bar clamp', along: 26.82, y: 1.5 },
 ]
 
+/** Construction power tools on the right half of the construction tool wall (S wall, plywood face). */
+const POWER_HUNG: { id: string; kind: string; title: string; description: string; along: number; y: number }[] = [
+  { id: 'cn-skilsaw', kind: 'worm-saw', title: 'Skilsaw', description: 'Worm-drive circular saw for framing and form boards', along: 22.75, y: 2.08 },
+  { id: 'cn-drill', kind: 'power-drill', title: 'Cordless drill', description: 'Drilling and driving on every job', along: 22.38, y: 1.6 },
+  { id: 'cn-framing-hammer', kind: 'framing-hammer', title: 'Framing hammer', description: '16" steel, straight claw', along: 22.78, y: 1.5 },
+  { id: 'cn-drilling-hammer', kind: 'drilling-hammer', title: 'Drilling hammer', description: '3 lb, for stakes and chisels', along: 23.05, y: 1.46 },
+]
+
+/** Floor equipment: [id, kind, title, description, world x, world z, rot, y]. */
+const POWER_FLOOR: [string, string, string, string, number, number, number, number?][] = [
+  // on the construction bench's lower shelf, blade facing the room
+  ['cn-concrete-saw', 'concrete-saw', 'Concrete saw', '14" cut-off saw for slabs, pavers and curbs', 23.35, 33.9, 180, 0.26],
+  ['cn-jackhammer', 'jackhammer', 'Jackhammer', 'Breaking out old concrete and footings', 26.05, 34.5, 0],
+  ['bay-tiller', 'rototiller', 'Honda rototiller', 'Rear-tine tiller for breaking ground before planting', 12.55, 31.45, -80],
+]
+
 const MIGRATIONS: { id: string; run: (L: Layout) => Layout }[] = [
   {
     // Dec 2026: construction tools rebuilt as wall-hung tools, pegboard hand
@@ -108,6 +124,28 @@ const MIGRATIONS: { id: string; run: (L: Layout) => Layout }[] = [
       if (!ids.has('us-flag')) {
         const mid = (L.building.z0 + L.building.z1) / 2
         wallItems.push(wallItem({ id: 'us-flag', kind: 'us-flag' }, { wall: 'W', along: mid, y: 5.2, inset: 0.85 }, L))
+      }
+      return { ...L, items, wallItems }
+    },
+  },
+  {
+    // Dec 2026: more construction tools (Skilsaw, drill, hammers, concrete saw,
+    // jackhammer), a Honda tiller by the skid steer, and the studio is now Morris Productions.
+    id: 'power-tools-and-tiller',
+    run: (L) => {
+      const ids = new Set([...L.items, ...L.wallItems].map((i) => i.id))
+      const r2 = (v: number) => Math.round(v * 100) / 100
+      const items: FloorItem[] = L.items.map((i) => (i.id === 'sebs-productions' && i.title === 'Sebs Productions' ? { ...i, title: 'Morris Productions' } : i))
+      const wallItems: WallItem[] = [...L.wallItems]
+      for (const t of POWER_HUNG) {
+        if (ids.has(t.id)) continue
+        wallItems.push(wallItem({ id: t.id, kind: t.kind }, { wall: 'S', along: t.along, y: t.y, inset: 0.505, title: t.title, description: t.description }, L))
+      }
+      for (const [id, kind, title, description, x, z, rot, y] of POWER_FLOOR) {
+        if (ids.has(id)) continue
+        const anchor = anchorAt(x, z, L)
+        const [cx, cz] = cornerXZ(anchor, L)
+        items.push({ id, kind, title, description, rot, ...(y ? { y } : {}), anchor, offset: [r2(x - cx), r2(z - cz)] })
       }
       return { ...L, items, wallItems }
     },
